@@ -20,7 +20,7 @@ Commit counts are capped samples; a missing GitHub Release is not evidence of no
 
 ## Provenance
 
-The author created the existing v1.1 skill. The public edition keeps the collector and core methodology and adds documentation, offline tests and a dated example.
+The author created the existing v1.1 skill. This public edition was prepared with Codex assistance. The public edition keeps the collector and core methodology and adds documentation, offline tests and a dated example.
 
 ## Related projects
 
